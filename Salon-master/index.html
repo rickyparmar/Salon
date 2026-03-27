@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html class="no-js" prefix="og: http://ogp.me/ns#"  lang="en-IN">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>Beauty &amp; Salon - Free Bootstrap 4 Template</title>
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> 
+
+        <meta name="description" content="Salon Bootstrap Themes & Templates Salon bootstrap themes and templates will help you create an amazing website for your beauty salon of any kind in no time." /> 
+        <link href="img/beauty-salon_logo_96dp.png" rel="apple-touch-icon" sizes="96x96">
+        <link href="img/beauty-salon_logo_96dp.png" rel="icon" sizes="96x96" type="image/png">
+        <meta content="img/beauty-salon_logo_96dp.png" name="msapplication-TileImage">
+        
+        <meta property="og:url" content="https://www.boostraptheme.com/demo/index.html" />
+        <meta property="og:title" content="Beauty and Salon - Free Bootstrap 4 Template | Boostraptheme" />
+        <meta property="og:locale" content="en_IN" /> 
+        <meta property="og:site_name" content="Boostraptheme" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:site" content="BoostrapTheme" />
+        <meta name="twitter:creator" content="BoostrapTheme" />
+		
+		<link href="https://fonts.googleapis.com/css?family=Lobster|Roboto:400,700" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css?family=Great+Vibes" rel="stylesheet">
+        <link rel='stylesheet' href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="css/owl.carousel.min.css">
+        <link rel="stylesheet" href="css/owl.theme.default.min.css">
+        <link rel="stylesheet" href="css/magnific-popup.css">
+        <link rel="stylesheet" href="css/animate.min.css">
+        <link rel="stylesheet" href="css/app.css">
+        <style>
+            .service-cont {
+                transition: transform 0.3s ease;
+            }
+            .service-cont:hover {
+                transform: translateY(-5px);
+            }
+            .service-desc small {
+                display: block;
+                font-size: 12px;
+                color: #888;
+                margin-top: 5px;
+            }
+            .modal .card {
+                border: 1px solid #eee;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                transition: transform 0.3s ease;
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+            }
+            .modal .card-body {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                padding: 15px;
+            }
+            .modal .card-text {
+                flex-grow: 1;
+                margin-bottom: 15px;
+            }
+            .modal .card:hover {
+                transform: translateY(-5px);
+            }
+            .modal .card-img-top {
+                height: 180px;
+                width: 100%;
+                object-fit: contain;
+                padding: 10px;
+                background-color: #f8f9fa;
+                border-bottom: 1px solid #eee;
+            }
+            .modal .price {
+                font-size: 1.25rem;
+                font-weight: bold;
+                color: #d4af37;
+                margin-top: 10px;
+            }
+            .modal .btn-primary {
+                background-color: #d4af37;
+                border-color: #d4af37;
+            }
+            .modal .btn-primary:hover {
+                background-color: #b59530;
+                border-color: #b59530;
+            }
+        </style>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/css/bootstrap-datepicker.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/css/bootstrap-datepicker3.min.css">
+        <style>
+            .appointment-form {
+                background: #fff;
+                padding: 40px;
+                border-radius: 5px;
+                box-shadow: 0 0 20px rgba(0,0,0,0.1);
+                margin: 50px auto;
+                max-width: 800px;
+            }
+            .appointment-form h2 {
+                text-align: center;
+                margin-bottom: 30px;
+                color: #d4af37;
+                font-family: 'Garamond';
+                font-size: 37px;
+            }
+            .form-control {
+                height: 50px;
+                margin-bottom: 20px;
+                border: 1px solid #ddd;
+                border-radius: 0;
+                padding: 10px 15px;
+            }
+            .form-control:focus {
+                border-color: #d4af37;
+                box-shadow: none;
+            }
+            .btn-book {
+                background: #d4af37;
+                color: #fff;
+                border: none;
+                padding: 12px 30px;
+                text-transform: uppercase;
+                font-weight: 600;
+                letter-spacing: 1px;
+                transition: all 0.3s;
+                width: 100%;
+                margin-top: 20px;
+            }
+            .btn-book:hover {
+                background: #b59530;
+                color: #fff;
+            }
+            .call-us {
+                text-align: center;
+                margin-top: 30px;
+                font-size: 18px;
+                color: #666;
+            }
+            .call-us a {
+                color: #d4af37;
+                text-decoration: none;
+                font-weight: 600;
+            }
+            .call-us i {
+                margin-right: 10px;
+                color: #d4af37;
+            }
+            .time-select {
+                display: flex;
+                gap: 10px;
+            }
+            .time-select select:first-child {
+                flex: 2;
+            }
+            .time-select select:last-child {
+                flex: 1;
+            }
+        </style>
+
+        <script src="js/jquery.min.js"></script>
+        <script> 
+            $(window).on('load', function(){ $(".loader").fadeOut(2000); }); 
+            $(function () {
+                new WOW().init();
+            });
+        </script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    </head>
+
+    <body>
+
+        <div class="loader"></div>
+        <!-- NAVIGATION 
+            =================-->
+            <div class="topmenu">
+              <div class="container">
+                <div class="row"  id="page-top">
+                  <div class="col-md-6 col-sm-6 phone"> 
+                        <div><i class="fa fa-phone"></i> Call Now: (91) 773 8573 97</div> 
+                  </div>	
+                  <div class="col-md-6 col-sm-6 address"> 
+                        <div><i class="fa fa-map-marker"></i> Mumbai, India 400068</div> 
+                  </div> 
+                </div>
+              </div>
+            </div> 
+            <nav class="navbar navbar-expand-lg navbar-light" id="mainNav" data-toggle="affix">
+              <div class="container-fluid">
+              	<a class="navbar-brand js-scroll-trigger" href="index.html"><img src='img/logo.png' style="max-height: 60px;" alt="" class="img-fluid"></a>
+                <button class="navbar-toggler navbar-toggler-center  ml-auto py-3 my-2 " type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                  Menu
+                  <i class="fa fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                  <ul class="navbar-nav text-uppercase ml-auto">
+                  	<li class="nav-item">
+                      <a class="nav-link js-scroll-trigger" href="#home">Home</a>
+                    </li>
+                  	<li class="nav-item">
+                      <a class="nav-link js-scroll-trigger" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link js-scroll-trigger" href="#about">About</a>
+                    </li>  
+                    <li class="nav-item">
+                      <a class="nav-link js-scroll-trigger" href="#team">Team</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link js-scroll-trigger" href="#testimonials">Testimonials</a>
+                    </li> 
+                    <li class="nav-item">
+                      <a class="nav-link js-scroll-trigger" href="#contact">Appointment</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+
+        <!-- HEADER 
+            =================-->
+            <header id="home">
+                <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                    <ol class="carousel-indicators">
+                      <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                      <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                    </ol>
+                    <div class="carousel-inner" role="listbox">
+                      <div class="carousel-item active" > 
+                        <div class="home-content-box"> 
+                            <div class="home-content-box-inner text-center">
+                                <div class="home-heading animated fadeInDown" >
+                                    <h3>Fascinating than any <br> fashion salon</h3>
+                                </div>
+                                <div class="home-btn wow fadeInUp" data-wow-delay="0.3s" >
+                                    <a class=" js-scroll-trigger" href="#contact" role="button" title="View Our Work"><button class="btn btn-lg btn-general btn-greenish ">Book Now</button></a>
+                                </div>
+                            </div>
+                        </div>                    
+                      </div>
+                      <div class="carousel-item" >
+                        <div class="home-content-box"> 
+                            <div class="home-content-box-inner text-center">
+                                <div class="home-heading animated fadeInDown" >
+                                	<h3>your hair style <br> our passionate team </h3>
+                                </div>
+                                <div class="home-btn fadeInDown">
+                                    <a class=" js-scroll-trigger" href="#contact" role="button" title="View Our Work"><button class="btn btn-lg btn-general btn-greenish ">Book Now</button></a>
+                                </div>
+                            </div>
+                        </div> 
+                      </div> 
+                    </div> 
+                </div>
+            </header>
+ 
+
+        <!-- SERVICES 
+            =================-->
+            <section id="services" class="services">
+                <div class="container">
+                	<div class="row mb-5">
+                        <div class="col-md-12 text-center mb-5">
+                            <div class="heading wow fadeInUp" data-wow-delay="0.3s">
+                                <h1>Services</h1>
+                                <div class="bord-bot"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row text-center">
+                        <div class="col-md-3 col-sm-6">
+                            <div class="service-cont wow fadeInUp" data-wow-delay="0.3s" data-toggle="modal" data-target="#haircutModal" style="cursor: pointer;">
+                                <img src='img/service/service-1.jpg' alt="Haircut" class="img-fluid">
+                                <div class="service-desc"><h4>Haircut</h4> <p>Starting From ₹200</p><small>Click to view styles</small></div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="service-cont wow fadeInUp" data-wow-delay="0.6s" data-toggle="modal" data-target="#threadingModal" style="cursor: pointer;">
+                                <img src='img/service/service-2.jpg' alt="Threading" class="img-fluid">
+                                <div class="service-desc"><h4>Treaming</h4> <p>Starting From ₹220</p><small>Click to view options</small></div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="service-cont wow fadeInUp" data-wow-delay="0.9s" data-toggle="modal" data-target="#shavingModal" style="cursor: pointer;">
+                                <img src='img/service/service-3.png' alt="Shaving" class="img-fluid">
+                                <div class="service-desc"><h4>Shaving</h4> <p>Starting From ₹180</p><small>Click to view options</small></div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="service-cont wow fadeInUp" data-wow-delay="1.2s" data-toggle="modal" data-target="#coloringModal" style="cursor: pointer;">
+                                <img src='img/service/service-4.png' alt="Coloring" class="img-fluid">
+                                <div class="service-desc"><h4>Coloring</h4> <p>Starting From ₹1000</p><small>Click to view options</small></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Haircut Services Modal -->
+            <div class="modal fade" id="haircutModal" tabindex="-1" role="dialog" aria-labelledby="haircutModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="haircutModalLabel">Haircut Styles</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="row">
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/haircuts/classic-cut.png' class="card-img-top" alt="Classic Cut">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Classic Cut</h5>
+                                            <p class="card-text">A timeless, clean look that never goes out of style.</p>
+                                            <div class="price">₹200</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/haircuts/undercut.png' class="card-img-top" alt="Undercut">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Undercut</h5>
+                                            <p class="card-text">Sleek and modern with shaved sides and back.</p>
+                                            <div class="price">₹220</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/haircuts/pompadour.png' class="card-img-top" alt="Pompadour">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Pompadour</h5>
+                                            <p class="card-text">Voluminous and stylish with height on top.</p>
+                                            <div class="price">₹250</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/haircuts/fade.png' class="card-img-top" alt="Fade">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Fade</h5>
+                                            <p class="card-text">Gradual fade from short to very short.</p>
+                                            <div class="price">₹300</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/haircuts/crew-cut.png' class="card-img-top" alt="Crew Cut">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Crew Cut</h5>
+                                            <p class="card-text">Short on the sides and back, slightly longer on top.</p>
+                                            <div class="price">₹230</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/haircuts/quiff.png' class="card-img-top" alt="Quiff">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Quiff</h5>
+                                            <p class="card-text">Volume and texture with a modern twist.</p>
+                                            <div class="price">₹220</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Threading Services Modal -->
+            <div class="modal fade" id="threadingModal" tabindex="-1" role="dialog" aria-labelledby="threadingModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="threadingModalLabel">Treamding Services</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="row">
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/threading/eyebrows.png' class="card-img-top" alt="Eyebrows Threading">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Eyebrows</h5>
+                                            <p class="card-text">Precise shaping and definition for perfect arches.</p>
+                                            <div class="price">₹220</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/threading/upper-lip.png' class="card-img-top" alt="Upper Lip Threading">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Upper Lip</h5>
+                                            <p class="card-text">Gentle hair removal for a smooth upper lip.</p>
+                                            <div class="price">₹250</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/threading/chin.png' class="card-img-top" alt="Chin Threading">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Chin</h5>
+                                            <p class="card-text">Remove unwanted hair from the chin area.</p>
+                                            <div class="price">₹280</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/threading/side-locks.png' class="card-img-top" alt="Side Locks Threading">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Side Locks</h5>
+                                            <p class="card-text">Clean up hair around the temples and sideburns.</p>
+                                            <div class="price">₹300</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/threading/forehead.png' class="card-img-top" alt="Forehead Threading">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Forehead</h5>
+                                            <p class="card-text">Remove peach fuzz and unwanted hair from the forehead.</p>
+                                            <div class="price">₹250</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/threading/full-face.png' class="card-img-top" alt="Full Face Threading">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Full Face</h5>
+                                            <p class="card-text">Complete facial hair removal for a flawless look.</p>
+                                            <div class="price">₹500</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shaving Services Modal -->
+            <div class="modal fade" id="shavingModal" tabindex="-1" role="dialog" aria-labelledby="shavingModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="shavingModalLabel">Shaving Services</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="row">
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/shaving/classic-shave.png' class="card-img-top" alt="Classic Shave">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Classic Shave</h5>
+                                            <p class="card-text">Traditional straight razor shave with hot towels.</p>
+                                            <div class="price">₹300</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/shaving/beard-trim.png' class="card-img-top" alt="Beard Trim">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Beard Trim</h5>
+                                            <p class="card-text">Precise beard shaping and trimming.</p>
+                                            <div class="price">₹250</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/shaving/head-shave.png' class="card-img-top" alt="Head Shave">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Head Shave</h5>
+                                            <p class="card-text">Smooth head shave with aftercare.</p>
+                                            <div class="price">₹350</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/shaving/royal-shave.png' class="card-img-top" alt="Royal Shave">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Royal Shave</h5>
+                                            <p class="card-text">Premium shave with facial massage and mask.</p>
+                                            <div class="price">₹500</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/shaving/beard-color.png' class="card-img-top" alt="Beard Coloring">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Beard Coloring</h5>
+                                            <p class="card-text">Professional beard coloring service.</p>
+                                            <div class="price">₹400</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/shaving/beard-wash.png' class="card-img-top" alt="Beard Care">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Beard Care</h5>
+                                            <p class="card-text">Deep cleaning and conditioning for your beard.</p>
+                                            <div class="price">₹350</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coloring Services Modal -->
+            <div class="modal fade" id="coloringModal" tabindex="-1" role="dialog" aria-labelledby="coloringModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="coloringModalLabel">Coloring Services</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="row">
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/coloring/global-color.png' class="card-img-top" alt="Global Coloring">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Global Coloring</h5>
+                                            <p class="card-text">Full head color application with premium dyes.</p>
+                                            <div class="price">₹1,200</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/coloring/highlights.png' class="card-img-top" alt="Highlights">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Highlights</h5>
+                                            <p class="card-text">Dimensional color with hand-painted highlights.</p>
+                                            <div class="price">₹1,500</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/coloring/balayage.png' class="card-img-top" alt="Balayage">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Balayage</h5>
+                                            <p class="card-text">Sun-kissed, natural-looking highlights.</p>
+                                            <div class="price">₹2,500</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/coloring/ombre.png' class="card-img-top" alt="Ombre">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Ombre</h5>
+                                            <p class="card-text">Gradual color transition from dark to light.</p>
+                                            <div class="price">₹2,000</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/coloring/root-touchup.png' class="card-img-top" alt="Root Touch Up">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Root Touch Up</h5>
+                                            <p class="card-text">Refresh your color at the roots.</p>
+                                            <div class="price">₹1,800</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4">
+                                    <div class="card h-100">
+                                        <img src='img/coloring/color-correction.png' class="card-img-top" alt="Color Correction">
+                                        <div class="card-body text-center">
+                                            <h5 class="card-title">Color Correction</h5>
+                                            <p class="card-text">Expert color correction services.</p>
+                                            <div class="price">₹3,000</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <!-- ABOUT 
+            =================-->
+            <section id="about" class="about">
+                <div class="container">
+                    <div class="row mb-5">
+                        <div class="col-md-12 text-center ">
+                            <div class="heading wow fadeInUp" data-wow-delay="0.3s">
+                                <h1>About Us</h1>
+                                <div class="bord-bot"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-4 my-auto">
+                            <div class="body-cont mb-5 wow fadeInUp" data-wow-delay="0.6s">
+                                <h3>Good Hair style Good Selfie</h3>
+                                <div class="bord-bottom"></div>
+                                <p>Running a salon successfully might not even seem very much managerial, but do not be fooled. Making up a winning salon simply means tying all the various aspects of luxury, style and beauty. Interior design is one of the factors that really encompass not just the layout of the salon but also the furniture of the salon as well.</p>
+                                <a href="#contact" class="img-fluid js-scroll-trigger"><button class="btn btn-general btn-white">ENQUIRIES</button></a>
+                            </div>
+                        </div>
+                        <div class="col-md-8 m-auto text-center">
+                            <div class="body-img-1 wow fadeInUp" data-wow-delay="0.9s">
+                                <img src='img/treamer-small.png' alt="" class="img-fluid">
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+            </section> 
+
+		<!-- PERFECT STYLE 
+            =================-->
+            <section class="perfect-style" id="perfect-style">
+            	<div class="container">
+            		<div class="row">
+            			<div class="col-md-6 my-auto">
+            				<div class="perfect-style-desc text-center  wow fadeInLeft" data-wow-delay="0.3s">
+            					<h3>Perfect Style</h3>
+								<p>Its professional salon really offers a very large number of various different kinds of treatments and each and every treatment come with corresponding furniture of the salon. all, products and treatments are really important aspects of the salon experience. </p>
+            				</div>
+            			</div>
+            		</div>
+            	</div>
+            </section>
+
+        <!-- TEAM 
+            =================-->
+            <section id="team" class="team pb-5">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4 col-sm-6">
+                            <div class="our-team wow fadeInUp" data-wow-delay="0.3s">
+                                <div class="pic">
+                                    <img src='img/team/team-1.jpg'>
+                                    <ul class="social">
+                                        <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-google-plus"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                                    </ul>
+                                </div>
+                                <div class="team-content">
+                                    <h3 class="title">Taneswar khan</h3>
+                                </div>
+                                <div class="team-layer">
+                                    <a href="#">Taneswar khan</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="our-team wow fadeInUp" data-wow-delay="0.6s">
+                                <div class="pic">
+                                    <img src='img/team/team-2.jpg'>
+                                    <ul class="social">
+                                        <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-google-plus"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                                    </ul>
+                                </div>
+                                <div class="team-content">
+                                    <h3 class="title">krish Modi</h3>
+                                </div>
+                                <div class="team-layer">
+                                    <a href="#">krish Modi</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="our-team wow fadeInUp" data-wow-delay="0.9s">
+                                <div class="pic">
+                                    <img src='img/team/team-3.jpg'>
+                                    <ul class="social">
+                                        <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-google-plus"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                                    </ul>
+                                </div>
+                                <div class="team-content">
+                                    <h3 class="title">Trisca Ben</h3>
+                                </div>
+                                <div class="team-layer">
+                                    <a href="#">Trisca Ben</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <!-- TESTIMONIALS 
+            =================-->
+            <section id="testimonials" class="testimonials">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div id="testimonial-slider" class="owl-carousel owl-theme">
+                                <div class="testimonial">
+                                    <div class="pic">
+                                        <img src='img/client/client-1.jpg'>
+                                    </div>
+                                    <p class="description">
+                                        If you are going to have a successful beauty salon, then you must have beauty salon equipment. Although there are plenty of other things that go into the making of a respectable and popular salon like competitive or affordable rates.
+                                    </p>
+                                    <h3 class="title">Rahul Singh</h3>
+                                    <small class="post">- india</small>
+                                </div>
+                                <div class="testimonial">
+                                    <div class="pic">
+                                        <img src='img/client/client-2.jpg'>
+                                    </div>
+                                    <p class="description">
+                                        style of a salon by the kind of furniture that it makes use of. Hence it is important to select the right kind of salon furniture and place it appropriately so that you are able to build an image that you are a fashionable stylist in the minds. 
+                                    </p>
+                                    <h3 class="title">Bhuvan Shah</h3>
+                                    <small class="post">- india</small>
+                                </div>
+                                <div class="testimonial">
+                                    <div class="pic">
+                                        <img src='img/client/client-3.jpg'>
+                                    </div>
+                                    <p class="description">
+                                        salon stock taking a crucial task for each and every owner. It is very well known by each and every person that the beauty products are very expensive and that is the reason why the salon owners know that they will get the best deal done when they go online.
+                                    </p>
+                                    <h3 class="title">Pranav Mishra</h3>
+                                    <small class="post">- India</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section> 
+  
+        <!-- APPOINTMENT FORM
+            =================-->
+            <section id="contact" class="contact pb-0">
+              <div class="container">
+                <div class="appointment-form">
+                    <h2>Let's not wait for the 'Perfect Look'<br>Book An Appointment Now!</h2>
+                    <form id="appointmentForm" novalidate="novalidate">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <input type="text" class="form-control" id="name" placeholder="Name" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <input type="tel" class="form-control" id="contact_number" placeholder="Contact" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" id="email" placeholder="Email Id" required>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" id="service" required onchange="updateServiceSubtypes()">
+                                <option value="" disabled selected>Select Service Type</option>
+                                <option value="haircut">Haircut</option>
+                                <option value="threading">Treaming</option>
+                                <option value="shaving">Shaving</option>
+                                <option value="coloring">Coloring</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="subtypeGroup" style="display: none;">
+                            <select class="form-control" id="serviceSubtype" onchange="updatePrice()" required>
+                                <option value="" disabled selected>Select Service Subtype</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" id="price" placeholder="Price" readonly required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control datepicker" id="date" placeholder="Select Date" required>
+                            <div class="invalid-feedback">Please select an appointment date</div>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" id="timeSlot" required>
+                                <option value="" disabled selected>Select Time Slot</option>
+                                <!-- Time slots will be populated by JavaScript -->
+                            </select>
+                            <div class="invalid-feedback">Please select a time slot</div>
+                        </div>
+                        <button type="submit" class="btn btn-book">Book Appointment</button>
+                        <div class="call-us">
+                            <i class="fa fa-phone"></i> Or call us @ <a href="tel:180021256657">1800 212 56657</a>
+                        </div>
+                    </form>
+                </div>
+              </div>
+ 
+              <!-- FOOTER 
+                   =================-->
+                <footer>
+                  <div class="container-fluid">
+                    <div class="row">
+                      <div class="col-md-5">
+                        <span class="copyright">Copyright &copy; 2018</span>
+                      </div>
+                      <div class="col-md-3">
+                        <ul class="list-inline social-buttons">
+                          <li class="list-inline-item">
+                            <a href="#">
+                              <i class="fa fa-twitter"></i>
+                            </a>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href="#">
+                              <i class="fa fa-facebook"></i>
+                            </a>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href="#">
+                              <i class="fa fa-linkedin"></i>
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                      <div class="col-md-4">
+                        <ul class="list-inline quicklinks">
+                          <li class="list-inline-item">
+                            <a href="#">Privacy Policy</a>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href="#">Terms of Use</a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </footer> 
+
+                <a href="#page-top" id="back-to-top" class="btn btn-sm btn-green btn-back-to-top  js-scroll-trigger hidden-sm hidden-xs" title="home" role="button">
+                    <i class="fa fa-angle-double-up"></i>
+                </a>
+
+            </section>
+            <style>
+                .alert {
+                    padding: 15px;
+                    margin-bottom: 20px;
+                    border: 1px solid transparent;
+                    border-radius: 4px;
+                    display: none;
+                }
+                .alert-success {
+                    color: #3c763d;
+                    background-color: #dff0d8;
+                    border-color: #d6e9c6;
+                }
+            </style>
+            <script>
+            // Function to show success message
+            function showSuccessMessage() {
+                const form = document.getElementById('appointmentForm');
+                let successDiv = document.getElementById('appointmentSuccess');
+                
+                if (!successDiv) {
+                    successDiv = document.createElement('div');
+                    successDiv.id = 'appointmentSuccess';
+                    successDiv.className = 'alert alert-success';
+                    successDiv.textContent = 'Your appointment has been booked successfully!';
+                    form.parentNode.insertBefore(successDiv, form);
+                }
+                
+                successDiv.style.display = 'block';
+                
+                // Scroll to show the success message
+                successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                // Clear the form
+                form.reset();
+                document.getElementById('price').value = '';
+                document.getElementById('subtypeGroup').style.display = 'none';
+            }
+        
+            // Form validation function
+            function validateForm() {
+    const form = document.getElementById('appointmentForm');
+    const requiredFields = form.querySelectorAll('[required]');
+    let isValid = true;
+
+    // Reset previous error states
+    requiredFields.forEach(field => {
+        field.classList.remove('is-invalid');
+        const feedback = field.parentNode.querySelector('.invalid-feedback');
+        if (feedback) feedback.remove();
+    });
+
+    // Required field validation
+    requiredFields.forEach(field => {
+        if (!field.value.trim()) {
+            field.classList.add('is-invalid');
+            isValid = false;
+        }
+    });
+
+    /* =======================
+       EMAIL VALIDATION
+       ======================= */
+    const emailField = document.getElementById('email');
+    const emailPattern = /^[a-zA-Z0-9._%+-]+@(gmail\.com|[a-zA-Z0-9.-]+\.com)$/;
+
+    if (emailField.value && !emailPattern.test(emailField.value)) {
+        emailField.classList.add('is-invalid');
+
+        const feedback = document.createElement('div');
+        feedback.className = 'invalid-feedback';
+        feedback.textContent = 'Email must end with .com or be a Gmail address';
+
+        emailField.parentNode.appendChild(feedback);
+        isValid = false;
+    }
+
+    /* =======================
+       CONTACT VALIDATION
+       ======================= */
+    const contactField = document.getElementById('contact');
+    const contactPattern = /^[0-9]{10}$/;
+
+    if (contactField.value && !contactPattern.test(contactField.value)) {
+        contactField.classList.add('is-invalid');
+
+        const feedback = document.createElement('div');
+        feedback.className = 'invalid-feedback';
+        feedback.textContent = 'Contact number must be exactly 10 digits';
+
+        contactField.parentNode.appendChild(feedback);
+        isValid = false;
+    }
+
+    // Scroll to first invalid field
+    if (!isValid) {
+        const firstInvalid = form.querySelector('.is-invalid');
+        if (firstInvalid) {
+            firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        return false;
+    }
+
+    return true;
+}
+
+            const services = {
+                haircut: [
+                    { name: "Classic Cut", price: 200 },
+                    { name: "Undercut", price: 220 },
+                    { name: "Pompadour", price: 250 },
+                    { name: "Fade", price: 300 },
+                    { name: "Crew Cut", price: 230 },
+                    { name: "Quiff", price: 220 }
+                ],
+                threading: [
+                    { name: "Eyebrows", price: 220 },
+                    { name: "Upper Lip", price: 250 },
+                    { name: "Chin", price: 280 },
+                    { name: "Side Locks", price: 300 },
+                    { name: "Forehead", price: 250 },
+                    { name: "Full Face", price: 500 }
+                ],
+                shaving: [
+                    { name: "Classic Shave", price: 300 },
+                    { name: "Beard Trim", price: 250 },
+                    { name: "Head Shave", price: 350 },
+                    { name: "Royal Shave", price: 500 },
+                    { name: "Beard Coloring", price: 400 },
+                    { name: "Beard Care", price: 350 }
+                ],
+                coloring: [
+                    { name: "Global Coloring", price: 1200 },
+                    { name: "Highlights", price: 1500 },
+                    { name: "Balayage", price: 2500 },
+                    { name: "Ombre", price: 2000 },
+                    { name: "Root Touch Up", price: 1800 },
+                    { name: "Color Correction", price: 3000 }
+                ]
+            };
+
+            function updateServiceSubtypes() {
+                const serviceType = document.getElementById('service').value;
+                const subtypeSelect = document.getElementById('serviceSubtype');
+                const subtypeGroup = document.getElementById('subtypeGroup');
+                
+                // Clear existing options
+                subtypeSelect.innerHTML = '<option value="" disabled selected>Select Service Subtype</option>';
+                
+                if (serviceType && services[serviceType]) {
+                    // Add new options
+                    services[serviceType].forEach(service => {
+                        const option = document.createElement('option');
+                        option.value = service.name;
+                        option.textContent = `${service.name} - ₹${service.price}`;
+                        option.dataset.price = service.price;
+                        subtypeSelect.appendChild(option);
+                    });
+                    
+                    // Show the subtype select
+                    subtypeGroup.style.display = 'block';
+                } else {
+                    // Hide the subtype select if no service is selected
+                    subtypeGroup.style.display = 'none';
+                }
+                
+                // Reset price
+                document.getElementById('price').value = '';
+            }
+
+            function updatePrice() {
+                const selectedOption = document.getElementById('serviceSubtype').selectedOptions[0];
+                if (selectedOption && selectedOption.dataset.price) {
+                    document.getElementById('price').value = `₹${selectedOption.dataset.price}`;
+                }
+            }
+        </script>
+        <script src="js/popper.min.js"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/jquery.easing.min.js"></script>
+        <script src="js/jquery.magnific-popup.min.js"></script> 
+        <script src="js/owl.carousel.min.js"></script>
+        <script src="js/jqBootstrapValidation.min.js"></script>
+        <script src="js/contact_me.min.js"></script>
+        <script src="js/wow.min.js"></script>
+        <script src="js/app.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+        <script>
+$(document).ready(function(){
+
+    // Function to generate time slots
+    function generateTimeSlots(bookedSlots = []) {
+        const timeSlots = [];
+        const startHour = 10; // 10 AM
+        const endHour = 19;   // 7 PM
+        
+        for (let hour = startHour; hour <= endHour; hour++) {
+            const time = `${hour.toString().padStart(2, '0')}:00`;
+            const isBooked = bookedSlots.includes(time);
+            timeSlots.push({
+                time: time,
+                booked: isBooked
+            });
+        }
+        
+        return timeSlots;
+    }
+    
+    // Function to update time slots based on selected date
+    async function updateTimeSlots(selectedDate) {
+        const timeSlotSelect = $('#timeSlot');
+        timeSlotSelect.empty().append('<option value="" disabled selected>Loading time slots...</option>');
+        
+        try {
+            // Convert date to YYYY-MM-DD format for Supabase query
+            const [day, month, year] = selectedDate.split('/');
+            const formattedDate = `${year}-${month}-${day}`;
+            
+            // Get booked slots for the selected date
+            const { data: bookedAppointments, error } = await supabase
+                .from('appointments')
+                .select('time_slot')
+                .eq('appointment_date', formattedDate);
+                
+            if (error) throw error;
+            
+            const bookedSlots = bookedAppointments.map(appt => appt.time_slot);
+            const timeSlots = generateTimeSlots(bookedSlots);
+            
+            // Update time slot dropdown
+            timeSlotSelect.empty().append('<option value="" disabled selected>Select Time Slot</option>');
+            
+            timeSlots.forEach(slot => {
+                const option = new Option(
+                    slot.booked ? `❌ ${slot.time} (Booked)` : `✅ ${slot.time}`,
+                    slot.time,
+                    false,
+                    false
+                );
+                option.disabled = slot.booked;
+                timeSlotSelect.append(option);
+            });
+            
+        } catch (error) {
+            console.error('Error fetching time slots:', error);
+            timeSlotSelect.empty().append('<option value="" disabled selected>Error loading time slots</option>');
+        }
+    }
+    
+    // Initialize datepicker with time slot update on date select
+    $('.datepicker').datepicker({
+        format: 'dd/mm/yyyy',
+        autoclose: true,
+        todayHighlight: true,
+        startDate: new Date(),
+        orientation: 'bottom auto',
+        todayBtn: 'linked',
+        daysOfWeekDisabled: '0',
+        datesDisabled: ['01/01/2025', '15/08/2025', '02/10/2025']
+    }).on('changeDate', function(e) {
+        const selectedDate = e.format('dd/mm/yyyy');
+        $('#date').val(selectedDate);
+        updateTimeSlots(selectedDate);
+    });
+    
+    // Also update time slots when date is manually typed in
+    $('#date').on('change', function() {
+        if ($(this).val()) {
+            updateTimeSlots($(this).val());
+        }
+    });
+
+    // ✅ Correct Supabase initialization
+    const supabaseUrl = 'https://ltrqiwfxbtozgthsimtr.supabase.co';
+    const supabaseKey = 'sb_publishable_r6ai6QnBeQt53kxl8k-Dvw_cvHCckAB';
+    const supabase = window.supabase.createClient(supabaseUrl, supabaseKey);
+    
+    // Initialize time slots if date is already selected
+    if ($('#date').val()) {
+        updateTimeSlots($('#date').val());
+    }
+
+    // Form submission handler
+    $('form#appointmentForm').on('submit', async function(e) {
+    e.preventDefault();
+
+    const submitBtn = $(this).find('button[type="submit"]');
+    const originalBtnText = submitBtn.html();
+    submitBtn.prop('disabled', true).html('Booking...');
+
+    try {
+        const name = $('#name').val().trim();
+        const contact = $('#contact_number').val().trim();
+        const email = $('#email').val().trim();
+        const serviceType = $('#service').val();
+        const serviceSubtype = $('#serviceSubtype').val();
+        const price = $('#price').val().replace('₹', '').trim();
+        const date = $('#date').val();
+
+        let isValid = true;
+        $('#appointmentForm [required]').each(function () {
+            if (!this.value.trim()) {
+                $(this).addClass('is-invalid');
+                isValid = false;
+            } else {
+                $(this).removeClass('is-invalid');
+            }
+        });
+
+        if (!isValid) {
+            submitBtn.prop('disabled', false).html(originalBtnText);
+            return;
+        }
+
+        const [day, month, year] = date.split('/');
+        const appointmentDate = `${year}-${month}-${day}`;
+        const timeSlot = $('#timeSlot').val();
+        
+        if (!timeSlot) {
+            alert('Please select a time slot');
+            submitBtn.prop('disabled', false).html(originalBtnText);
+            return;
+        }
+
+        const { error } = await supabase
+            .from('appointments')
+            .insert({
+                name,
+                contact: contact,
+                email,
+                service_type: serviceType,
+                service_subtype: serviceSubtype,
+                price,
+                appointment_date: appointmentDate,
+                time_slot: timeSlot,
+                created_at: new Date().toISOString(),
+                time_slot: timeSlot,
+                created_at: new Date().toISOString()
+            });
+
+        if (error) {
+            console.error(error);
+            submitBtn.prop('disabled', false).html(originalBtnText);
+            return;
+        }
+
+        this.reset();
+        $('#subtypeGroup').hide();
+
+        submitBtn.prop('disabled', false).html(originalBtnText);
+
+    } catch (err) {
+        console.error(err);
+        submitBtn.prop('disabled', false).html(originalBtnText);
+    }
+});
+});
+</script>
+
+        <!--Start of Tawk.to Script-->
+            <script type="text/javascript">
+            var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+            (function(){
+                var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+                s1.async=true;
+                s1.src='https://embed.tawk.to/5a6d77fc4b401e45400c7419/default';
+                s1.charset='UTF-8';
+                s1.setAttribute('crossorigin','*');
+                s0.parentNode.insertBefore(s1,s0);
+            })();
+            </script>
+        <!--End of Tawk.to Script-->
+    </body>
+</html>
